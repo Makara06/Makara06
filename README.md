@@ -60,7 +60,7 @@ Here are some of the projects I'm working on:
 
 - GitHub: https://github.com/Makara06
 - Email: saroumakara06@gmail.com
-- phome: 096 4211 914
+- phone: 096 4211 914
 
 ---
 
