@@ -1,7 +1,7 @@
 
 # Hi, I'm Makara Sarou 👋
 
-### Frontend Developer | Web Development Enthusiast
+### Frontend Developer 
 
 I'm passionate about building modern, responsive, and user-friendly web applications.
 
@@ -25,8 +25,6 @@ Currently, I'm focusing on improving my frontend development skills and building
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
-- React.js
 
 ### Programming & Tools
 - Git
@@ -47,9 +45,7 @@ Here are some of the projects I'm working on:
 
 | Project | Description | Technologies |
 |---------|-------------|--------------|
-| Project 1 | Web Application | HTML, CSS, JS |
-| Project 2 | Responsive Website | Bootstrap |
-| Project 3 | React Application | React.js |
+| Project 1 | Siem Reap Tourism | HTML, CSS, JS | in progress |
 
 > More projects coming soon!
 
@@ -57,22 +53,21 @@ Here are some of the projects I'm working on:
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default)
 
 ---
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- Email: YOUR_EMAIL
+- GitHub: https://github.com/Makara06
+- Email: saroumakara06@gmail.com
+- phome: 096 4211 914
 
 ---
 
 ## 💡 My Goal
 
 My goal is to become a skilled Frontend Developer by continuously learning, practicing, and building real-world projects.
+My biggest goal is full stack web developer.
 
 **"Learning every day, building every day, improving every day."**
 
