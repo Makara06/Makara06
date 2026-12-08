@@ -45,7 +45,7 @@ Here are some of the projects I'm working on:
 
 | Project | Description | Technologies |
 |---------|-------------|--------------|
-| Project 1 | Siem Reap Tourism | HTML, CSS, JS | in progress |
+| Siem Reap Tourism | Visit Siem Reap  | HTML, CSS, JS | in progress |
 
 > More projects coming soon!
 
