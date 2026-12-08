@@ -13,7 +13,7 @@ Currently, I'm focusing on improving my frontend development skills and building
 
 - 🌱 Currently learning Frontend Development
 - 💻 Interested in building modern web applications
-- 🎯 Goal: Become a Professional Frontend Developer
+- 🎯 Goal: Become a Professional Full Stack Developer
 - 📚 Always learning new technologies and improving my skills
 - 🤝 Open to collaboration and learning opportunities
 
