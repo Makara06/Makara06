@@ -1,76 +1,56 @@
+# Hi, I'm Sarou Makara 👋
 
-# Hi, I'm Makara Sarou 👋
+**Information Technology Graduate | Full-Stack Web Developer (MERN Stack)**
 
-### Frontend Developer 
-
-I'm passionate about building modern, responsive, and user-friendly web applications.
-
-Currently, I'm focusing on improving my frontend development skills and building real-world projects to grow as a professional developer.
+I hold a Bachelor of Science in Information Technology from Build Bright University (graduated October 2026) with a strong foundation in full-stack web development (**React.js, Node.js, Express.js, MongoDB**) and **RESTful APIs** gained through academic coursework and personal projects. Backed by practical IT support experience, I am a fast learner eager to contribute strong problem-solving and coding skills to a technical team.
 
 ---
 
-## 🚀 About Me
+## 🛠️ Technical Skills
 
-- 🌱 Currently learning Frontend Development
-- 💻 Interested in building modern web applications
-- 🎯 Goal: Become a Professional Full Stack Developer
-- 📚 Always learning new technologies and improving my skills
-- 🤝 Open to collaboration and learning opportunities
+- **Front-End:** HTML5, CSS3, JavaScript (ES6+), React.js, Flutter & Dart
+- **Back-End:** Node.js, Express.js, Python, RESTful APIs
+- **Databases:** MongoDB (MongoDB Atlas), Firebase (Firestore), MySQL
+- **Tools:** Git, GitHub, VS Code
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend Development
-- HTML5
-- CSS3
-- JavaScript
-
-### Programming & Tools
-- Git
-- GitHub
-- VS Code
-
-### Currently Learning
-- Advanced JavaScript
-- React.js
-- Responsive Web Design
-- REST API Integration
+### Soft Skills & Languages
+- **Soft Skills:** Problem-Solving, Teamwork & Collaboration, Time Management
+- **Languages:** Khmer (Native), English (Intermediate)
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Projects
 
-Here are some of the projects I'm working on:
+### Personal Portfolio Website
+**Tech Stack:** HTML, CSS, JavaScript  
+Built a responsive personal portfolio featuring project showcases and a contact section.
 
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| Siem Reap Tourism | Visit Siem Reap  | HTML, CSS, JS | in progress |
-
-> More projects coming soon!
-
----
-
-## 📊 GitHub Statistics
-
+### Siem Reap Tourism Website *(In Progress)*
+**Tech Stack:** HTML, CSS, JavaScript  
+Developing a responsive local travel guide highlighting attractions and stays in Siem Reap.
 
 ---
 
-## 🌐 Connect With Me
+## 💼 Work Experience
 
-- GitHub: https://github.com/Makara06
-- Email: saroumakara06@gmail.com
-- phone: 096 4211 914
-
----
-
-## 💡 My Goal
-
-My goal is to become a skilled Frontend Developer by continuously learning, practicing, and building real-world projects.
-My biggest goal is full stack web developer.
-
-**"Learning every day, building every day, improving every day."**
+**Vireak Buntham Express** — *IT Support and Parcel Receiving Staff* (2023–2024)
+- Troubleshot branch computers, label printers, and network issues to prevent downtime.
+- Processed daily parcels using internal tracking software, ensuring accurate customer and shipment records.
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+## 🎓 Education
+
+- **Build Bright University** (2022–2026)  
+  Bachelor of Science in Information Technology — *Graduated October 2026*
+- **Varin High School** (2020–2022)  
+  Completed Diploma of Baccalaureate
+
+---
+
+## 📫 Contact Me
+
+- **Phone / Telegram:** @Sarou_Makara
+- **Email:** [saroumakara06@gmail.com](mailto:saroumakara06@gmail.com)
+- **GitHub:** [github.com/Makara06](https://github.com/Makara06)
+- **Location:** Phnom Penh, Cambodia
