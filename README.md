@@ -21,7 +21,7 @@ I hold a Bachelor of Science in Information Technology from Build Bright Univers
 
 ## 🚀 Projects
 
-### Personal Portfolio Website
+### [Personal Portfolio Website](https://makara-sarou.vercel.app/)
 **Tech Stack:** HTML, CSS, JavaScript  
 Built a responsive personal portfolio featuring project showcases and a contact section.
 
@@ -50,7 +50,7 @@ Developing a responsive local travel guide highlighting attractions and stays in
 
 ## 📫 Contact Me
 
-- **Phone / Telegram:** @Sarou_Makara
+- **Telegram:** @Sarou_Makara
 - **Email:** [saroumakara06@gmail.com](mailto:saroumakara06@gmail.com)
 - **GitHub:** [github.com/Makara06](https://github.com/Makara06)
 - **Location:** Phnom Penh, Cambodia
