@@ -11,7 +11,7 @@ I hold a Bachelor of Science in Information Technology from Build Bright Univers
 - **Front-End:** HTML5, CSS3, JavaScript (ES6+), React.js, Flutter & Dart
 - **Back-End:** Node.js, Express.js, Python, RESTful APIs
 - **Databases:** MongoDB (MongoDB Atlas), Firebase (Firestore), MySQL
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub, VS Code, Figma, Draw Io
 
 ### Soft Skills & Languages
 - **Soft Skills:** Problem-Solving, Teamwork & Collaboration, Time Management
